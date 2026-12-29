@@ -3,6 +3,7 @@ module.exports = {
     tailwindcss: {},
     autoprefixer: {
       grid: 'autoplace',
+      flexbox: 'defaults',
     },
   },
 }
